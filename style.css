@@ -23,13 +23,12 @@ h1 {
   text-shadow: 
     0 0 10px #ff1493,
     0 0 25px #ff1493;
-    order: 2;  }
+}
 .gift  {
   position: relative;
   width: 220px;
   height: 230px;
   persrective: 800px;
-  order: 2;
 }
 .gift-box {
   position: absolute;
@@ -43,6 +42,9 @@ h1 {
     15px 15px 30px #000,
     0 0 25px #ff1493;
   transform: rotateY(-15deg);
+  display: flex;
+  justify-content: center;
+  aligh-items: center;
 }
 .gift-box::before {
   content: "";
@@ -103,7 +105,7 @@ h1 {
 .bow-right {
   transform: rotate(25deg); }
 .heart {
-  position: absoute;
+  position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
