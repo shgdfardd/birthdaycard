@@ -68,10 +68,37 @@ h1 {
   transform: rotate(-25deg); }
 .bow-right {
   transform: rotate(25deg); }
-
-
-
-
+.heart {
+  position: absoute;
+  top: -65px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ff003c;
+  font-size
+  : 55px;
+  text-shadow:
+    0 0 10px #ff003c,
+    0 0 25px #ff003c; }
+.heart {
+  anmation: heartbeat 1s
+infinite;  }
+@keyframes heartbeat {
+  0% {
+    transform:
+translateX(-50%) scale(1); }
+  25% {
+    transform:
+translateX(-50%) scale(1.2); }
+    50% {
+    transform:
+translateX(-50%) scale(1); }
+  75% {
+    transform:
+translateX(-50%) scale(1.2); }
+  100% {
+    transform:
+translateX(-50%) scale(1); }
+}
 
 
 
