@@ -11,41 +11,51 @@ body {
   justify-content: center;
   aligh-items: center;
   overflow: hidden;    }
-h1{
-  color: #ff4fa3;
-  font-size: 2.5rem;
-  text-shadow: 0 0 15px #ff1493; }
 .container {
   display: flex;
   flex-direction: column;
   aligh-items: center;
-  gap: 80px;  }
+  justify-content: center;
+  gap: 35px; }
 h1 {
   color: #ff4fa3;
   font-size: 2rem;
-  text-shadow: 0 0 15px #ff1493; }
+  text-shadow: 
+    0 0 10px #ff1493,
+    0 0 25px #ff1493;
+    order: 2;  }
 .gift  {
   position: relative;
-  width: 180px;
-  height: 150px;  }
+  width: 220px;
+  height: 230px;
+  persrective: 800px;
+  order: 2;
+}
 .gift-box {
   position: absolute;
   bottom: 0;
+  left: 20px;
   width: 180px;
-  height: 110px;
-  background: #e60073;
-  border-radius: 5px;  }
+  height: 160px;
+  background: linear-gradient(135deg, #ff3399, #c90062);
+  border-radius: 5px;
+  box-shadow:
+    15px 15px 30px #000,
+    0 0 25px #ff1493;
+  transform: rotateY(-15deg);
+}
 .gift-lid {
   position: absolute;
-  top: 0;
-  left: -10px;
+  top: 35px;
+  left: 10px;
   width: 200px;
-  height: 40px;
-  background: #ff3399;
-  border-radius: 5px;
+  height: 45px;
+  background: linear-gradient(135deg, #ff75b8, #e60073);
+  border-radius: 6px;
   transition: transform 0.8s ease;
   transform-origin: left center;
-  z-index: 2; }
+  transform-style: preserve-3d;
+  z-index: 3; }
 .ribbon {
   position: absolute;
   left: 50%;
@@ -146,7 +156,6 @@ translateX(-50%) scale(1); }
   to { transform: translate(0, -130px); opacity: 0; } }
 @keyframes fly8 {
   to { transform: translate(0, 120px); opacity: 0; } }
-
 
 
 
