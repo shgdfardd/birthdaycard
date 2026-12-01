@@ -15,3 +15,39 @@ h1{
   color: #ff4fa3;
   font-size: 2.5rem;
   text-shadow: 0 0 15px #ff1493; }
+.container {
+  display: flex;
+  flex-direction: column;
+  aligh-items: center;
+  gap: 80px;  }
+h1 {
+  color: #ff4fa3;
+  font-size: 2rem;
+  text-shadow: 0 0 15px #ff1493; }
+.gift  {
+  position: relative;
+  width: 180px;
+  height: 150px;  }
+.gift-box {
+  position: absolute;
+  bottom: 0;
+  width: 180px;
+  height: 110px;
+  background: #e60073;
+  border-radius: 5px;  }
+.gift-lid {
+  position: absolute;
+  top: 0;
+  left: -10px;
+  width: 200px;
+  height: 40px;
+  background: #ff3399;
+  border-radius: 5px;
+  z-index: 2; }
+.ribbon {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 100%;
+  background: #ffc1dc; }
