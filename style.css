@@ -51,3 +51,42 @@ h1 {
   width: 30px;
   height: 100%;
   background: #ffc1dc; }
+.bow {
+  position: absolute;
+  top: -30px;
+  left: 50%,
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px; }
+.bow-left,
+-bow-right {
+  width: 35px;
+  height: 25px;
+  background: #ffb6d9;
+  border-radius: 50%; }
+.bow-left {
+  transform: rotate(-25deg); }
+.bow-right {
+  transform: rotate(25deg); }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
