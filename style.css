@@ -1,0 +1,17 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; }
+body {
+  background: #050005;
+  color: white;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  aligh-items: center;
+  overflow: hidden;    }
+h1{
+  color: #ff4fa3;
+  font-size: 2.5rem;
+  text-shadow: 0 0 15px #ff1493; }
