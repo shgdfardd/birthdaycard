@@ -43,6 +43,8 @@ h1 {
   height: 40px;
   background: #ff3399;
   border-radius: 5px;
+  transition: transform 0.8s ease;
+  transform-origin: left center;
   z-index: 2; }
 .ribbon {
   position: absolute;
@@ -99,7 +101,8 @@ translateX(-50%) scale(1.2); }
     transform:
 translateX(-50%) scale(1); }
 }
-
+.gift.open .gift-lid {
+  transform: translateY(-100px) rotate(-25deg); }
 
 
 
