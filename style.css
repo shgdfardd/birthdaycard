@@ -103,10 +103,49 @@ translateX(-50%) scale(1); }
 }
 .gift.open .gift-lid {
   transform: translateY(-100px) rotate(-25deg); }
-
-
-
-
+.hearts {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 5;
+  pointer-events: none; }
+.hearts span {
+  position: absolute;
+  color: #ff003c;
+  font-size: 25px;
+  opacity: 0; }
+.gift.open .hearts span:nth-child(1) {
+  animation: fly1 1s forwards; }
+.gift.open .hearts span:nth-child(2) {
+  animation: fly2 1s forwards; }
+.gift.open .hearts span:nth-child(3) {
+  animation: fly3 1s forwards; }
+.gift.open .hearts span:nth-child(4) {
+  animation: fly4 1s forwards; }
+.gift.open .hearts span:nth-child(5) {
+  animation: fly5 1s forwards; }
+.gift.open .hearts span:nth-child(6 {
+  animation: fly6 1s forwards; }
+.gift.open .hearts span:nth-child(7) {
+  animation: fly7 1s forwards; }
+.gift.open .hearts span:nth-child(8) {
+  animation: fly8 1s forwards; }
+@keyframes fly1 {
+  to { transform: translate(-100px, -100px); opacity: 0; } }
+@keyframes fly2 {
+  to { transform: translate(100px, -100px); opacity: 0; } }
+@keyframes fly3 {
+  to { transform: translate(-120px, 20px); opacity: 0; } }
+@keyframes fly4 {
+  to { transform: translate(120px, 20px); opacity: 0; } }
+@keyframes fly5 {
+  to { transform: translate(-80px, 100px); opacity: 0; } }
+@keyframes fly6 {
+  to { transform: translate(80px, 100px); opacity: 0; } }
+@keyframes fly7 {
+  to { transform: translate(0, -130px); opacity: 0; } }
+@keyframes fly8 {
+  to { transform: translate(0, 120px); opacity: 0; } }
 
 
 
